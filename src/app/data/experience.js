@@ -5,7 +5,7 @@ export const roles = [
   {
     role: 'Full Stack Developer',
     period: 'Recent',
-    line: 'Led enterprise integration and data migration initiatives, including a business-critical student case-management migration and modernization of legacy SQL workflows supporting approximately 3,000 students. Developed cloud integrations, internal automation, and QA tooling to improve data reliability, system maintainability, and institutional operations.',
+    line: 'Led enterprise integration and data migration initiatives, including a institution-critical student case-management migration and modernization of legacy SQL workflows supporting approximately 3,000 students. Developed cloud integrations, internal automation, and QA tooling to improve data reliability, system maintainability, and institutional operations.',
   },
   {
     organization: 'Gamefam',
