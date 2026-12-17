@@ -5,7 +5,7 @@ export const roles = [
   {
     role: 'Full Stack Developer',
     period: 'Current',
-    line: 'Led enterprise integration and data migration initiatives, including a institution-critical student case-management migration and modernization of legacy SQL workflows supporting approximately 3,000 students. Developed cloud integrations, internal automation, and QA tooling to improve data reliability, system maintainability, and institutional operations.',
+    line: "I develop and maintain enterprise integrations, automate operational workflows, and build internal tools for data validation, QA, and troubleshooting across HR, Finance, and student information systems. I've led major modernization initiatives supporting business-critical institutional operations, including the on-schedule migration of over 45,000 historical student conduct and care case records, collaborating with Student Affairs directors to translate business requirements into technical solutions. My work also involves modernizing legacy SQL workflows supporting over 5,000 students and advancing cloud integration projects using Oracle Integration Cloud, with a focus on automated data exchange, secure file transfers, and reliable deployment processes.",
   },
   {
     organization: 'Gamefam',
