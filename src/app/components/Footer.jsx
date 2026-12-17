@@ -1,7 +1,7 @@
 const Footer = () => (
   <footer className="border-t border-line">
     <div className="container-page flex items-center justify-between py-8">
-      <p className="label">© {new Date().getFullYear()} Mkhanyisi</p>
+      <p className="label">© 2026 Mkhanyisi</p>
       <a href="#top" className="label transition-colors hover:text-fg">
         <span aria-hidden="true">✦ </span>
         Back to top
