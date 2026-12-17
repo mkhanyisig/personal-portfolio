@@ -43,10 +43,6 @@ export const projects = [
         label: 'Code',
         href: 'https://github.com/mkhanyisig/Deep-Learning-Events-Project',
       },
-      {
-        label: 'Report',
-        href: 'https://github.com/mkhanyisig/Deep-Learning-Events-Project/blob/main/Mkhanyisi%20Gemdze%20COSI%20165B%20Final%20Report.pdf',
-      },
     ],
   },
   {
