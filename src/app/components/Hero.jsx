@@ -82,7 +82,7 @@ const Hero = () => (
         />
         <Image
           src="/images/mk3.png"
-          alt="Portrait of Mkhanyisi Gamedze"
+          alt="Portrait of Mkhanyisi"
           width={502}
           height={497}
           priority

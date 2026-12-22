@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://mkhanyisi.xyz'),
   title: { default: title, template: '%s · Mkhanyisi' },
   description,
-  authors: [{ name: 'Mkhanyisi Gamedze' }],
+  authors: [{ name: 'Mkhanyisi' }],
   openGraph: {
     type: 'website',
     url: '/',
