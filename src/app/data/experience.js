@@ -5,7 +5,7 @@ export const roles = [
   {
     role: 'Full Stack Developer',
     period: 'Current',
-    line: 'Led enterprise integration and data migration initiatives, including a institution-critical student case-management migration and modernization of legacy SQL workflows supporting approximately 3,000 students. Developed cloud integrations, internal automation, and QA tooling to improve data reliability, system maintainability, and institutional operations.',
+    line: "I develop and maintain enterprise integrations, automate operational workflows, and build internal tools for data validation, QA, and troubleshooting across HR, Finance, and student information systems. I've led major modernization initiatives supporting business-critical institutional operations, including the on-schedule migration of over 45,000 historical student conduct and care case records, collaborating with Student Affairs directors to translate business requirements into technical solutions. My work also involves modernizing legacy SQL workflows supporting over 5,000 students and advancing cloud integration projects using Oracle Integration Cloud, with a focus on automated data exchange, secure file transfers, and reliable deployment processes.",
   },
   {
     organization: 'Gamefam',
@@ -13,7 +13,7 @@ export const roles = [
     logo: '/images/gamefamII.png',
     logoFit: 'contain', // tall mascot on white; cropping cuts it off
     period: '2024 – 2025',
-    line: 'Built backend services and custom analytics for RoMonitor, a Roblox engagement analytics platform supporting game portfolio performance tracking. Led applied ML research using proprietary and custom datasets, developing DAU and MAU prediction models that improved estimation accuracy and were deployed to the platform for beta testing with paying customers.',
+    line: 'Developed backend services and custom analytics for RoMonitor, a Roblox engagement analytics platform. Led applied machine learning research from experimentation (Revenue and Engagement estimates) through production integration, developing predictive models that reduced engagement(DAU & MAU) estimation error from approximately 350% to <15%. Presented technical findings to executive leadership and advanced the models into beta testing with paying customers.',
   },
   {
     organization: 'Electives',
@@ -21,7 +21,7 @@ export const roles = [
     period: '2023 – 2024',
     logo: '/images/electives2.png',
     url: 'https://www.electives.io/',
-    line: 'Built end-to-end product features for an early-stage corporate live-learning platform, working across frontend applications and fully serverless AWS microservices. Collaborated within a small engineering team to launch class memberships, a pivotal product offering that strengthened client engagement, while improving platform integrations, automated testing, and maintainability.',
+    line: 'Built and delivered end-to-end product features for an early-stage B2B corporate learning platform, working across React/NextJS applications and serverless AWS microservices. Played a key engineering role within small team in launching class memberships, a strategic product offering supporting client engagement, while improving platform integrations, automated testing, and system maintainability.',
   },
   {
     organization: 'HubSpot',
