@@ -60,10 +60,6 @@ export const projects = [
         label: 'Code',
         href: 'https://github.com/mkhanyisig/brandeis-apartment-search',
       },
-      {
-        label: 'Files',
-        href: 'https://drive.google.com/drive/folders/18_WBurlnf1uv1L9oIhv2ox87tU8g3PFK?usp=drive_link',
-      },
     ],
   },
   {
